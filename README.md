@@ -185,3 +185,25 @@ Portfolio focused on:
 - Knowledge Management
 - Business Analysis
 - Static CMS architecture
+
+
+---
+
+## Status
+
+🟢 Portfolio CMS Engine v1.0
+
+Projekt jest aktywnie rozwijany.
+
+## Documentation
+
+This repository contains only materials intended for public presentation.
+
+Some documentation has been limited or anonymized due to business confidentiality and respect for clients' and employers' interests.
+
+## Roadmap
+
+- Portfolio CMS Engine development
+- Knowledge Explorer expansion
+- Additional projects
+- Mobile improvements

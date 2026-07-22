@@ -1,1 +1,1 @@
-Ze względu na poufność danych biznesowych dokumentacja udostępniona w portfolio i repozytorium GitHub została ograniczona do zakresu przeznaczonego do publicznej prezentacji.
+Niektóre materiały zostały ograniczone lub zanonimizowane ze względu na poufność danych biznesowych oraz poszanowanie interesów klientów i pracodawców.
