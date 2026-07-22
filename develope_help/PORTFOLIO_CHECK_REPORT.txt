@@ -1,0 +1,31 @@
+﻿
+${cfg.logo?.src||
+${i.href}
+${item.href}
+${logo}
+${this.e(url
+${x.href}
+$2
+BRAKUJACE PLIKI: 16
+c.brand?.logo||
+enabled:
+KONTROLA PORTFOLIO - 2026-07-20 11:44:19
+src:
+this.fileUrl(f.path
+url(
+
+Mozliwa sciezka bezwzgledna: components\category-browser\category-browser.md
+Mozliwa sciezka bezwzgledna: components\content-pages\content-pages.md
+Mozliwa sciezka bezwzgledna: components\content-view\content-view.js
+Mozliwa sciezka bezwzgledna: config\homepage.md
+Mozliwa sciezka bezwzgledna: content\strony\01-kim-jestem.md
+Mozliwa sciezka bezwzgledna: content\strony\02-projekty.md
+Mozliwa sciezka bezwzgledna: content\strony\03-mapa-kompetencji.md
+Mozliwa sciezka bezwzgledna: content\strony\04-baza-wiedzy.md
+Mozliwa sciezka bezwzgledna: content\strony\05-kontakt.md
+Mozliwa sciezka bezwzgledna: content\strony\10-kompetencje.md
+Mozliwa sciezka bezwzgledna: content\strony\11-technologie.md
+Mozliwa sciezka bezwzgledna: content\strony\12-dokumenty.md
+Mozliwa sciezka bezwzgledna: content\strony\13-efekty.md
+Mozliwa sciezka bezwzgledna: content\strony\14-branze.md
+OSTRZEZENIA: 14

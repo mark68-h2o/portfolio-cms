@@ -1,0 +1,30 @@
+---
+dictionary: "branze"
+items:
+  - id: "produkcja"
+    name: "Produkcja"
+  - id: "stolarka_okienna"
+    name: "Stolarka okienna"
+  - id: "automotive"
+    name: "Automotive"
+  - id: "logistyka"
+    name: "Logistyka"
+  - id: "transport_pasazerski"
+    name: "Transport pasażerski"
+  - id: "handel_b2b"
+    name: "Handel B2B"
+  - id: "it"
+    name: "Systemy informatyczne"
+  - id: "bazy_danych"
+    name: "Bazy danych"
+  - id: "edukacja"
+    name: "Edukacja"
+  - id: "administracja"
+    name: "Administracja i organizacja pracy"
+  - id: "analityka_badawcza"
+    name: "Analityka badawcza"
+  - id: "ai"
+    name: "Sztuczna inteligencja"
+---
+
+# Słownik branż

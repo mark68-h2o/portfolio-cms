@@ -1,0 +1,23 @@
+
+.experience-map{max-width:var(--page-max);margin:0 auto 52px;padding:0 clamp(18px,3.5vw,52px)}
+.experience-map__panel{background:#fff;border:1px solid #dfe5ea;border-radius:12px;box-shadow:0 14px 34px rgba(4,22,38,.11);overflow:hidden}
+.experience-map__header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:26px 28px 18px;border-bottom:1px solid #e4e9ed}
+.experience-map__header h2{margin:0;color:var(--navy);font-size:1.45rem}
+.experience-map__header p{margin:4px 0 0;color:#6a7885;font-size:.88rem}
+.experience-map__tabs{display:flex;gap:8px;flex-wrap:wrap}
+.experience-map__tab{padding:9px 13px;border:1px solid #d6dee5;border-radius:7px;color:var(--navy);background:#f8fafb;cursor:pointer}
+.experience-map__tab:hover,.experience-map__tab.active{color:#fff;background:var(--navy);border-color:var(--navy)}
+.experience-map__body{padding:24px 28px 30px}
+.experience-map__groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.experience-group{border:1px solid #dfe5ea;border-radius:9px;background:#fbfcfd;overflow:hidden}
+.experience-group__toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px;border:0;color:var(--navy);background:transparent;text-align:left;cursor:pointer}
+.experience-group__toggle:hover,.experience-group.open .experience-group__toggle{background:#fff8e8}
+.experience-group__name{font-weight:750;line-height:1.25}
+.experience-group__count{min-width:30px;height:30px;display:grid;place-items:center;border-radius:999px;color:#fff;background:var(--navy-2);font-size:.78rem;font-weight:750}
+.experience-group__projects{display:none;padding:0 15px 15px;gap:7px}
+.experience-group.open .experience-group__projects{display:grid}
+.experience-project{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px;color:#28455e;border:1px solid #e1e7ec;border-radius:7px;background:#fff;text-decoration:none;font-size:.86rem}
+.experience-project:hover{color:#0c58b0;border-color:#b9cee1}
+.experience-project__arrow{color:var(--gold);font-weight:800}
+@media(max-width:1050px){.experience-map__groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.experience-map__header{display:block}.experience-map__tabs{margin-top:16px}.experience-map__groups{grid-template-columns:1fr}}

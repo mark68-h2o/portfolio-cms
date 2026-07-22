@@ -1,0 +1,201 @@
+.route-explorer #module-hero,.route-explorer #module-tiles{display:none!important}.knowledge-explorer{min-height:calc(100vh - var(--topbar-height));padding:18px;background:linear-gradient(rgba(3,15,27,.4),rgba(3,15,27,.56)),url("../../images/background/background.png") center/cover fixed}.knowledge-explorer__shell{height:calc(100vh - var(--topbar-height) - 36px);display:grid;grid-template-columns:1fr;overflow:hidden;border:1px solid rgba(255,255,255,.18);border-radius:12px;box-shadow:0 24px 55px rgba(0,0,0,.28)}.knowledge-explorer__shell.has-content{grid-template-columns:var(--knowledge-nav-width,33.333%) var(--knowledge-content-width,66.667%)}.knowledge-explorer__nav{height:100%;display:flex;flex-direction:column;padding:18px;color:#eef4f8;background:rgba(7,28,48,var(--explorer-opacity,.88))}.knowledge-explorer__head{display:flex;justify-content:space-between;align-items:center}.knowledge-explorer__close{padding:8px 12px;border:1px solid rgba(255,255,255,.28);border-radius:7px;color:#fff;background:transparent}.knowledge-explorer__search{height:44px;margin:12px 0 8px;padding:0 13px;border:1px solid rgba(255,255,255,.28);border-radius:7px;color:#fff;background:rgba(255,255,255,.06)}.knowledge-tree-scroll{flex:1;min-height:0;overflow-y:auto}.knowledge-node{opacity:var(--knowledge-inactive-opacity,.78)}.knowledge-node.active-path{opacity:1}.knowledge-node__row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:6px;min-height:38px;padding:5px 8px;border-radius:6px}.knowledge-node.active-path>.knowledge-node__row{background:rgba(255,255,255,var(--active-path-opacity,.14))}.knowledge-node__toggle{width:22px;height:26px;border:0;color:var(--gold);background:transparent}.knowledge-node__toggle::before{content:"▶";font-size:.72rem}.knowledge-node.open>.knowledge-node__row .knowledge-node__toggle::before{content:"▼"}.knowledge-node.leaf>.knowledge-node__row .knowledge-node__toggle{visibility:hidden}.knowledge-node__label{cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.knowledge-node__children{display:none;position:relative;margin-left:var(--knowledge-indent,19px);padding-left:11px}.knowledge-node.open>.knowledge-node__children{display:grid}.knowledge-node__children::before{content:"";position:absolute;left:1px;top:0;bottom:7px;width:1px;background:rgba(255,255,255,.15)}.knowledge-explorer__content{display:none;height:100%;overflow-y:auto;background:rgba(255,255,255,var(--content-opacity,.96))}.has-content .knowledge-explorer__content{display:block}.knowledge-content__mobile-head{display:none}.knowledge-content__body{padding:34px clamp(24px,5vw,70px) 48px;line-height:1.72}.knowledge-content__body h1,.knowledge-content__body h2{color:var(--navy)}@media(max-width:850px){.knowledge-explorer{padding:0}.knowledge-explorer__shell,.knowledge-explorer__shell.has-content{height:calc(100vh - var(--topbar-height));grid-template-columns:1fr;border:0;border-radius:0}.knowledge-explorer__shell.has-content .knowledge-explorer__nav{display:none}.knowledge-content__mobile-head{display:block;padding:10px 14px}.knowledge-content__mobile-back{border:0;background:transparent;color:#0b4e8d;font-weight:700}}
+/* Poprawki wysokości i niezależnego przewijania paneli */
+.knowledge-explorer,
+.knowledge-explorer__shell,
+.knowledge-explorer__nav,
+.knowledge-explorer__content,
+.knowledge-tree-scroll,
+.knowledge-content__body{box-sizing:border-box}
+.knowledge-explorer{height:calc(100dvh - var(--topbar-height));min-height:0;overflow:hidden}
+.knowledge-explorer__shell{height:100%;min-height:0}
+.knowledge-explorer__nav{min-height:0;overflow:hidden}
+.knowledge-tree-scroll{min-height:0;overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable}
+.knowledge-explorer__content{min-height:0;overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable}
+.knowledge-content__subtitle{margin-top:-.5rem;color:#526779;font-size:1.08rem}
+.knowledge-file-image{display:block;max-width:100%;height:auto;margin:18px auto;border-radius:8px}
+.knowledge-file-media,.knowledge-file-audio{display:block;width:100%;max-width:100%;margin:18px 0}
+.knowledge-file-pdf{display:block;width:100%;height:calc(100dvh - var(--topbar-height) - 190px);min-height:520px;border:1px solid #d9e1e7;border-radius:8px;background:#fff}
+.knowledge-file-text{max-width:100%;overflow:auto;padding:18px;border:1px solid #d9e1e7;border-radius:8px;background:#f7f9fb;white-space:pre-wrap;word-break:break-word}
+.knowledge-file-card{padding:22px;border:1px solid #d9e1e7;border-radius:8px;background:#f7f9fb}
+.knowledge-file-actions{margin-top:18px}
+.knowledge-file-actions a{font-weight:700;color:#0d5cb6}
+@media(max-width:850px){.knowledge-explorer{height:calc(100dvh - var(--topbar-height))}.knowledge-explorer__shell,.knowledge-explorer__shell.has-content{height:100%}.knowledge-file-pdf{height:calc(100dvh - var(--topbar-height) - 160px);min-height:360px}}
+
+/* Chroniony podgląd materiałów: bez narzędzi przeglądarki i bez linku do źródła */
+.knowledge-content__body--file{min-height:100%;padding:18px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;overflow:visible;user-select:none;-webkit-user-select:none}
+.knowledge-confidentiality-notice{width:100%;box-sizing:border-box;padding:7px 11px;border:1px solid rgba(132,91,0,.28);border-radius:6px;background:rgba(255,244,204,.92);color:#7a3f00;font-size:.78rem;line-height:1.35;text-align:left}
+.knowledge-confidentiality-notice p{margin:0}
+.knowledge-file-stage{width:100%;min-height:0;flex:1;display:flex;align-items:center;justify-content:center}
+.knowledge-file-loading{margin:auto;color:#526779}
+.knowledge-pdf-grid{width:100%;min-height:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(var(--pdf-page-width,220px),100%),var(--pdf-page-width,220px)));justify-content:center;align-content:center;align-items:start;gap:16px;padding:8px;box-sizing:border-box}
+.knowledge-pdf-page{display:block;max-width:100%;height:auto;background:#fff;box-shadow:0 3px 14px rgba(0,0,0,.2);pointer-events:none}
+.knowledge-file-image{width:auto;max-width:min(900px,100%);max-height:calc(100dvh - var(--topbar-height) - 90px);object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.knowledge-file-media{width:auto;max-width:min(900px,100%);max-height:calc(100dvh - var(--topbar-height) - 90px)}
+.knowledge-file-audio{width:min(720px,100%)}
+.knowledge-file-actions,.knowledge-file-pdf{display:none!important}
+@media(max-width:850px){.knowledge-content__body--file{padding:10px}.knowledge-pdf-grid{gap:10px;padding:4px}.knowledge-file-image,.knowledge-file-media{max-height:calc(100dvh - var(--topbar-height) - 70px)}}
+
+/* Patch mobilny: drzewo pozostaje widoczne, a treść otwiera się poniżej. */
+.knowledge-node--locate>.knowledge-node__row{animation:knowledge-locate 1.15s ease-out}
+@keyframes knowledge-locate{0%,35%{box-shadow:0 0 0 2px rgba(212,175,55,.9);background:rgba(212,175,55,.22)}100%{box-shadow:0 0 0 0 rgba(212,175,55,0)}}
+
+@media(max-width:850px){
+  .knowledge-explorer__shell.has-content{
+    display:grid;
+    grid-template-columns:1fr;
+    grid-template-rows:minmax(225px,42%) minmax(0,58%);
+  }
+  .knowledge-explorer__shell.has-content .knowledge-explorer__nav{
+    display:flex;
+    min-height:0;
+    border-bottom:1px solid rgba(255,255,255,.2);
+  }
+  .knowledge-explorer__content{
+    position:relative;
+    min-height:0;
+    overflow-x:hidden;
+    overflow-y:auto;
+    scroll-behavior:smooth;
+  }
+  .knowledge-content__mobile-head{
+    display:block;
+    position:sticky;
+    top:0;
+    z-index:30;
+    padding:8px 12px;
+    border-bottom:1px solid rgba(11,78,141,.16);
+    background:rgba(247,250,252,.94);
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+  }
+  .knowledge-content__mobile-back{
+    display:block;
+    width:100%;
+    min-height:38px;
+    padding:7px 10px;
+    border:1px solid rgba(11,78,141,.2);
+    border-radius:7px;
+    text-align:left;
+    background:rgba(255,255,255,.72);
+    cursor:pointer;
+  }
+  .knowledge-content__body{padding:20px 16px 36px}
+  .knowledge-content__body--file{padding:10px}
+}
+
+/* Patch v1.0.2: konfigurowana wysokość drzewa na telefonie i ponowne rozwijanie. */
+.knowledge-explorer__head-actions{display:flex;align-items:center;gap:8px}
+.knowledge-explorer__mobile-toggle{display:none;width:34px;height:34px;border:1px solid rgba(255,255,255,.28);border-radius:7px;color:var(--gold);background:rgba(255,255,255,.06);cursor:pointer}
+@media(max-width:850px){
+  .knowledge-explorer__mobile-toggle{display:inline-grid;place-items:center}
+  .knowledge-explorer__shell.has-content{
+    grid-template-rows:minmax(var(--mobile-explorer-collapsed-height,300px),var(--mobile-explorer-collapsed-height,300px)) minmax(0,1fr);
+    transition:grid-template-rows .28s ease;
+  }
+  .knowledge-explorer__shell.has-content.mobile-nav-expanded{
+    grid-template-rows:minmax(var(--mobile-explorer-expanded-height,62dvh),var(--mobile-explorer-expanded-height,62dvh)) minmax(0,1fr);
+  }
+  .knowledge-explorer__nav{position:relative}
+  .knowledge-content__mobile-back{position:relative;padding-right:42px}
+  .knowledge-content__mobile-back::after{content:"▲";position:absolute;right:13px;top:50%;transform:translateY(-50%);color:var(--gold)}
+}
+
+
+/* RC2c: mobilny Explorer jako jedna przewijana strona. */
+@media(max-width:850px){
+  html{scroll-behavior:smooth}
+  body.route-explorer{overflow-x:hidden;overflow-y:auto}
+  .knowledge-explorer{
+    height:auto;
+    min-height:calc(100dvh - var(--topbar-height));
+    overflow:visible;
+    padding:0;
+    background-attachment:scroll;
+  }
+  .knowledge-explorer__shell,
+  .knowledge-explorer__shell.has-content,
+  .knowledge-explorer__shell.has-content.mobile-nav-expanded{
+    display:block;
+    height:auto;
+    min-height:calc(100dvh - var(--topbar-height));
+    overflow:visible;
+    border:0;
+    border-radius:0;
+  }
+  .knowledge-explorer__shell.has-content .knowledge-explorer__nav,
+  .knowledge-explorer__nav{
+    display:flex;
+    height:auto;
+    min-height:0;
+    overflow:visible;
+    padding:14px 12px 18px;
+    border-bottom:1px solid rgba(255,255,255,.2);
+  }
+  .knowledge-explorer__head{position:relative}
+  .knowledge-explorer__head h1{margin:.25rem 0;font-size:1.15rem}
+  .knowledge-explorer__mobile-toggle{display:none!important}
+  .knowledge-explorer__search{height:40px;margin:9px 0 6px}
+  .knowledge-tree-scroll{
+    flex:none;
+    height:auto;
+    max-height:none;
+    min-height:0;
+    overflow:visible;
+    scrollbar-gutter:auto;
+  }
+  .knowledge-node__row{min-height:36px;padding:4px 5px}
+  .knowledge-node__label{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
+  .knowledge-explorer__content,
+  .has-content .knowledge-explorer__content{
+    display:block;
+    height:auto;
+    min-height:0;
+    overflow:visible;
+    scrollbar-gutter:auto;
+    background:rgba(255,255,255,var(--content-opacity,.96));
+  }
+  .knowledge-content__mobile-head{
+    display:block;
+    position:static;
+    height:0;
+    padding:0;
+    border:0;
+    background:transparent;
+  }
+  .knowledge-content__mobile-back{
+    position:fixed;
+    left:50%;
+    right:auto;
+    bottom:max(10px,env(safe-area-inset-bottom));
+    z-index:120;
+    display:block;
+    width:auto;
+    max-width:calc(100vw - 24px);
+    min-height:34px;
+    padding:6px 13px;
+    border:1px solid rgba(212,175,55,.48);
+    border-radius:8px;
+    color:#eef4f8;
+    background:rgba(7,28,48,.94);
+    box-shadow:0 5px 18px rgba(0,0,0,.28);
+    font-size:.86rem;
+    font-weight:700;
+    line-height:1.2;
+    white-space:nowrap;
+    transform:translate(-50%,calc(100% + 28px));
+    opacity:0;
+    pointer-events:none;
+    transition:transform .2s ease,opacity .2s ease;
+  }
+  .knowledge-content__mobile-back::after{content:none!important}
+  .knowledge-content__mobile-back.is-visible{
+    transform:translate(-50%,0);
+    opacity:1;
+    pointer-events:auto;
+  }
+  .knowledge-content__body{min-height:0;padding:22px 15px 60px}
+  .knowledge-content__body--file{min-height:0;display:block;padding:10px 8px 60px}
+  .knowledge-file-stage{min-height:0;display:block}
+  .knowledge-pdf-grid{min-height:0;align-content:start}
+  .knowledge-file-image,.knowledge-file-media{max-height:none}
+}

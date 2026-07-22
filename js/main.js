@@ -1,0 +1,1 @@
+(async()=>{try{await LayoutLoader.apply();await TopMenu.render();await Hero.render();await Tiles.render();addEventListener("hashchange",()=>ContentView.route());await ContentView.route()}catch(e){console.error(e);document.body.insertAdjacentHTML("beforeend",`<div class="component-error">${e.message}</div>`)}})();

@@ -1,0 +1,21 @@
+# Lokalne materiały projektowe — nie publikować w repozytorium GitHub
+/content/projekty/001-eurocolor/
+/content/projekty/002-eurolines/
+/content/projekty/003-srodowisko/
+/content/projekty/004-knor/
+/content/projekty/005-plastic-omnium/
+/content/projekty/006-komsta/
+/content/projekty/007-modernizacja-danych/
+/content/projekty/008-ai-lab/
+/content/projekty/009-technika-it/
+/content/projekty/010-rakon/
+/content/projekty/011-portfolio-cms-engine/
+
+# Manifest generowany lokalnie na podstawie niepublicznych materiałów
+/data/project-files.json
+
+# Pliki robocze systemu
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

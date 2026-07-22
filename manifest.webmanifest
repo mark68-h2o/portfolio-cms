@@ -1,0 +1,14 @@
+{
+  "name": "Marek Strug — Portfolio projektów",
+  "short_name": "Marek Strug",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#041423",
+  "theme_color": "#041423",
+  "icons": [
+    {"src":"images/favicon/apple-touch-icon.png","sizes":"180x180","type":"image/png"},
+    {"src":"images/favicon/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

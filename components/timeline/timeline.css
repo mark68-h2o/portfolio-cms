@@ -1,0 +1,21 @@
+.timeline-module{max-width:var(--timeline-max-width,1280px);margin:0 auto 58px;padding:0 clamp(18px,3.5vw,52px)}
+.timeline-panel{background:#fff;border:1px solid #dfe5ea;border-radius:12px;box-shadow:0 14px 34px rgba(4,22,38,.11);overflow:hidden}
+.timeline-header{padding:28px 30px 20px;border-bottom:1px solid #e4e9ed}
+.timeline-header h2{margin:0;color:var(--navy);font-size:1.55rem}
+.timeline-header p{margin:7px 0 0;max-width:900px;color:#687785}
+.timeline-scroll{overflow-x:auto;padding:34px 30px 38px}
+.timeline-track{position:relative;display:flex;align-items:stretch;gap:24px;min-width:max-content;padding:26px 6px 10px}
+.timeline-track::before{content:"";position:absolute;left:0;right:0;top:14px;height:3px;background:linear-gradient(90deg,var(--navy),var(--gold),var(--navy-2));border-radius:999px}
+.timeline-item{position:relative;width:var(--timeline-card-width,300px);padding-top:18px}
+.timeline-item::before{content:"";position:absolute;top:-18px;left:24px;width:15px;height:15px;border:4px solid #fff;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--navy)}
+.timeline-year{display:inline-flex;align-items:center;gap:7px;margin-bottom:9px;color:var(--navy);font-weight:820}
+.timeline-year--unverified{color:#8a6b20}
+.timeline-year__mark{padding:2px 6px;border-radius:999px;color:#6d5312;background:#fff3c9;font-size:.66rem;font-weight:700}
+.timeline-card{min-height:290px;display:flex;flex-direction:column;padding:19px;border:1px solid #dfe5ea;border-radius:10px;background:#fbfcfd;box-shadow:0 8px 22px rgba(4,22,38,.07)}
+.timeline-phase{margin-bottom:8px;color:#a77a15;font-size:.75rem;font-weight:820;letter-spacing:.07em;text-transform:uppercase}
+.timeline-card h3{margin:0 0 10px;color:var(--navy);font-size:1.16rem;line-height:1.25}
+.timeline-description{margin:0 0 15px;color:#61717f;font-size:.86rem;line-height:1.55}
+.timeline-capabilities{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.timeline-capability{padding:4px 8px;border-radius:999px;color:#31516a;background:#edf3f7;font-size:.7rem}
+.timeline-link{display:inline-block;margin-top:15px;color:#0c58b0;text-decoration:none;font-size:.84rem;font-weight:720}
+.timeline-note{padding:0 30px 28px;color:#778590;font-size:.8rem}

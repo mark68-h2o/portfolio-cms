@@ -1,0 +1,1 @@
+window.ConfigLoader={async load(path){const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw new Error(path);const t=await r.text();const body=t.split("---")[1]||"";const out={};let current=null;for(const line of body.split(/\r?\n/)){const m=line.match(/^([A-Za-z_][\w-]*):\s*["']?(.*?)["']?$/);if(m){out[m[1]]=m[2];current=m[1]}}return out}};

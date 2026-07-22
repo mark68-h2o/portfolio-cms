@@ -1,0 +1,14 @@
+:root{
+  --page-max:1440px;--topbar-height:76px;--navy:#071c30;--navy-2:#0c2b46;
+  --paper:#fff;--ink:#22303d;--gold:#c9a44c;--line:rgba(255,255,255,.16);
+  --hero-min-height:620px;--hero-overlay:.48;--hero-logo-width:42%;
+  --hero-logo-max-width:650px;--hero-logo-min-width:280px;
+  --search-width:360px;--search-left:2fr;--search-right:1fr;--filter-cols:3;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Segoe UI,Arial,sans-serif;background:#f5f7f9;color:var(--ink)}
+body.search-open{overflow:hidden}
+a{color:inherit}
+button,input{font:inherit}
+#module-content-view{min-height:0}
+.component-error{padding:24px;background:#fff2f2;color:#7b1d1d;border:1px solid #efcaca}

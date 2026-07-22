@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "content/strony/00-start.md",
+    "content/strony/01-kim-jestem.md",
+    "content/strony/02-projekty.md",
+    "content/strony/03-mapa-kompetencji.md",
+    "content/strony/04-baza-wiedzy.md",
+    "content/strony/05-kontakt.md",
+    "content/strony/10-kompetencje.md",
+    "content/strony/11-technologie.md",
+    "content/strony/12-dokumenty.md",
+    "content/strony/13-efekty.md",
+    "content/strony/14-branze.md"
+  ],
+  "projects": [
+    "content/projekty/001-eurocolor.md",
+    "content/projekty/002-eurolines.md",
+    "content/projekty/003-srodowisko.md",
+    "content/projekty/004-knor.md",
+    "content/projekty/005-plastic-omnium.md",
+    "content/projekty/006-komsta.md",
+    "content/projekty/007-modernizacja-danych.md",
+    "content/projekty/008-ai-lab.md",
+    "content/projekty/009-technika-it.md",
+    "content/projekty/010-rakon.md",
+	"content/projekty/011-portfolio-cms-engine.md"
+  ],
+  "dictionaries": {
+    "kompetencje": "content/slowniki/kompetencje.md",
+    "technologie": "content/slowniki/technologie.md",
+    "branze": "content/slowniki/branze.md",
+    "efekty": "content/slowniki/efekty.md",
+    "role": "content/slowniki/role.md",
+    "typy_dokumentow": "content/slowniki/typy_dokumentow.md"
+  }
+}
