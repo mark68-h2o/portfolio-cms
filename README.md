@@ -1,51 +1,147 @@
-# Portfolio CMS Engine
+<p align="center">
+  <img src="images/hero-home.png" alt="Portfolio CMS Engine" width="100%">
+</p>
 
-A lightweight static Content Management System (CMS) designed to present technical, engineering and AI projects in a structured and interactive way.
+<h1 align="center">Portfolio CMS Engine</h1>
 
-Unlike traditional portfolio websites, Portfolio CMS Engine separates content from presentation and provides a modular architecture that allows projects, documentation and knowledge resources to be managed using Markdown files.
+<p align="center">
+  <strong>Static platform for presenting engineering, architecture and AI projects.</strong>
+</p>
+
+<p align="center">
+Content • Knowledge • Documentation • Architecture
+</p>
 
 ---
 
 ## Overview
 
-Portfolio CMS Engine was created as a personal portfolio platform focused on software engineering, data analysis and AI-assisted development.
+Portfolio CMS Engine is a lightweight static platform created to present engineering, software architecture and AI projects in a structured, searchable and maintainable way.
 
-The project demonstrates how a static website can provide many features commonly associated with classic CMS platforms while remaining fast, portable and easy to maintain.
+Unlike traditional portfolio websites, the platform separates **content**, **presentation** and **navigation**, allowing documentation and projects to evolve independently from the application itself.
 
-The entire project is based on static files and does not require a database or server-side framework.
-
----
-
-## Key Features
-
-- Static CMS architecture
-- Markdown-based content
-- Modular component structure
-- Interactive project explorer
-- Knowledge Explorer
-- Timeline visualization
-- Search engine
-- Category filtering
-- Responsive interface
-- Progressive enhancement
-- Easy project expansion
-- Simple deployment
+The entire solution is based on static files and requires no database or backend framework.
 
 ---
 
-## Technology Stack
+# Why Portfolio CMS?
+
+Traditional portfolios usually present projects as isolated pages.
+
+Portfolio CMS Engine organizes knowledge into a unified environment where:
+
+- Projects
+- Documentation
+- Technologies
+- Competencies
+- Business achievements
+
+are interconnected through a consistent navigation model.
+
+The result is not only a portfolio but also a lightweight knowledge management platform.
+
+---
+
+# Key Features
+
+| Feature | Description |
+|----------|-------------|
+| 📁 Project Explorer | Structured presentation of engineering projects |
+| 📚 Knowledge Explorer | Hierarchical navigation through portfolio resources |
+| 📄 Documentation Browser | Integrated public documentation |
+| 🔎 Search Engine | Fast navigation through project resources |
+| 📅 Timeline | Professional experience visualization |
+| 📝 Markdown Content | Content separated from presentation |
+| 🧩 Modular Architecture | Easy project expansion |
+| 📱 Responsive Interface | Desktop and mobile ready |
+| ⚡ Static Deployment | No backend required |
+
+---
+
+# Screenshots
+
+## Home
+
+<p align="center">
+<img src="images/hero-home.png" width="100%">
+</p>
+
+Main application dashboard.
+
+---
+
+## Project Explorer
+
+<p align="center">
+<img src="images/project-view.png" width="100%">
+</p>
+
+Engineering projects presented together with technologies, documentation and business context.
+
+---
+
+## Knowledge Explorer
+
+<p align="center">
+<img src="images/knowledge-explorer.png" width="100%">
+</p>
+
+Hierarchical navigation through portfolio knowledge and supporting resources.
+
+---
+
+## Documentation Browser
+
+<p align="center">
+<img src="images/documents-view.png" width="100%">
+</p>
+
+Integrated access to publicly available project documentation.
+
+---
+
+# Architecture
+
+```
+                     Markdown Content
+                            │
+                            ▼
+                  Portfolio CMS Engine
+                            │
+        ┌───────────────────┼───────────────────┐
+        ▼                   ▼                   ▼
+   Projects          Documentation       Knowledge
+        │                   │                   │
+        └───────────────────┼───────────────────┘
+                    Unified Navigation
+                            │
+                            ▼
+                 Responsive User Interface
+```
+
+The platform is built around three independent layers:
+
+- Content
+- Presentation
+- Navigation
+
+This architecture allows the portfolio to grow without changing the application core.
+
+---
+
+# Technology Stack
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- Vanilla JavaScript
 - Markdown
-- JSON configuration
+- JSON
 - PDF.js
-- PowerShell helper scripts
+- PowerShell
 
 ---
 
-## Project Structure
+# Project Structure
 
 ```text
 /
@@ -58,152 +154,77 @@ The entire project is based on static files and does not require a database or s
 ├── images/
 ├── js/
 ├── vendor/
-│
 ├── index.html
 ├── manifest.webmanifest
 ├── robots.txt
 ├── sitemap.xml
-│
-├── START_PORTFOLIO.cmd
-├── START_PORTFOLIO.ps1
 └── README.md
 ```
 
 ---
 
-## Main Modules
+# Design Principles
 
-### Project Explorer
-
-Interactive navigation through engineering and AI projects.
-
-### Knowledge Explorer
-
-Hierarchical browsing of knowledge resources.
-
-### Timeline
-
-Visual presentation of professional experience and project history.
-
-### Search
-
-Full-text search across project descriptions.
-
-### Content Engine
-
-Markdown-driven content rendering.
+- Simplicity
+- Separation of concerns
+- Modular architecture
+- Portability
+- Static deployment
+- Knowledge-oriented organization
 
 ---
 
-## Running locally
+# Development Philosophy
 
-Clone the repository.
-
-Start the local server:
-
-```text
-START_PORTFOLIO.cmd
-```
-
-or
-
-```text
-START_PORTFOLIO.ps1
-```
-
-Open your browser and navigate to the local address displayed by the script.
-
----
-
-## Design Goals
-
-- simplicity
-- maintainability
-- modularity
-- portability
-- readable content structure
-- separation of content and presentation
-
----
-
-## Development Philosophy
-
-This project was developed incrementally using an iterative design approach.
-
-Artificial Intelligence was used as a development assistant for:
+Artificial Intelligence was used as a development assistant during:
 
 - architecture discussions
+- implementation support
 - code generation
 - refactoring
 - documentation
-- testing support
+- testing
 
-All architectural decisions, verification and final implementation were made by the project author.
+All architectural decisions, verification and final implementation remain the responsibility of the project author.
 
 ---
 
-## Roadmap
-
-Planned improvements include:
+# Roadmap
 
 - GitHub Pages deployment
-- additional content modules
-- advanced search
-- multilingual support
-- plugin architecture
-- automatic content generation
+- Knowledge Explorer expansion
+- Additional portfolio projects
+- Advanced search
+- Multilingual support
+- Plugin architecture
 
 ---
 
-## Screenshots
+# Documentation
 
-*(screenshots will be added in future releases)*
+This repository contains only materials intended for public presentation.
 
----
-
-## Documentation and confidentiality
-
-This repository contains only materials intended for public presentation. Some project documentation has been limited or anonymized to protect confidential business information and the interests of clients and employers.
+Some documentation has been reduced or anonymized to protect confidential business information and respect the interests of clients and employers.
 
 ---
 
-## License
-
-This project is released under the MIT License.
-
----
-
-## Author
+# Author
 
 **Marek Strug**
 
-Portfolio focused on:
+Areas of interest:
 
-- AI-assisted software development
-- Prompt Engineering
+- System Architecture
+- Business Analysis
 - Data Engineering
 - Knowledge Management
-- Business Analysis
-- Static CMS architecture
-
+- AI-assisted Software Development
+- Prompt Engineering
 
 ---
 
 ## Status
 
-🟢 Portfolio CMS Engine v1.0
+🟢 **Portfolio CMS Engine v1.0**
 
-Projekt jest aktywnie rozwijany.
-
-## Documentation
-
-This repository contains only materials intended for public presentation.
-
-Some documentation has been limited or anonymized due to business confidentiality and respect for clients' and employers' interests.
-
-## Roadmap
-
-- Portfolio CMS Engine development
-- Knowledge Explorer expansion
-- Additional projects
-- Mobile improvements
+Actively developed.
